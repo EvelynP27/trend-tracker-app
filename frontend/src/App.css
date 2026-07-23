@@ -1,0 +1,50 @@
+.dashboard {
+
+    display: flex;
+
+    gap: 40px;
+
+    padding: 20px;
+
+}
+
+
+.sidebar {
+
+    width: 200px;
+
+}
+
+
+.content {
+
+    flex: 1;
+
+}
+
+.chart-container {
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 20px;
+
+    margin-top: 20px;
+
+    box-shadow:
+            0 2px 8px rgba(0,0,0,0.1);
+
+}
+
+button {
+
+    display: block;
+
+    width: 150px;
+
+    margin-bottom: 10px;
+
+    padding: 8px;
+
+}
